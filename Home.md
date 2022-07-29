@@ -1,6 +1,6 @@
-# [Open Contracting Digital Procurement System](xx)
+# [Open Contracting Digital Procurement System](https://github.com/EBRDDigitalTransformation/OCDS-UNCITRAL-Open-Networking-Digital-Procurement/wiki)
 
-# _Executive summary_
+## _Executive summary_
 The concept paper summarises a vision for digital transformation of public procurement developed by the EBRD UNCITRAL Public Procurement Initiative, a joint technical cooperation programme of the European Bank for Reconstruction and Development (the EBRD) and United Nations Commission on International Trade Law (UNCITRAL).  The paper details main characteristics of the innovative approach to digitalisation of public procurement function in the government, in line with Open Government principles and building on Open Contracting Data Standard. 
 Key considerations for implementation of the new digital procurement model are explained from regulatory, business and technology perspectives and aim to facilitate a governance model for public procurement function that is delivering:
 1)	public procurement policy that is user-and performance driven;
@@ -50,7 +50,7 @@ To address the problem in practice, it is proposed to start implementation of th
 
 Starting digitalisation of public procurement from micro value public contracts allows testing the local capacities for embracing eProcurement techniques. New eProcurement regulation, new digital tools and new operational practices for online marketplaces can be conducted at low risk. It also brings innovation opportunities. Because typical laws do not cover micro value, optimisation of this procurement process for digital environment can be experimental and thus very innovative. When electronic bidding for micro public contracts is well established on the market, lessons learned from their digitalisation can be applied to the next part of the public procurement market – low value contracts that are of no interest to international trade but of huge importance to domestic suppliers and contractors. More eProcurement tools can be brought forward, because both contracting authorities and suppliers have already gained some confidence in using digital tools for public procurement. When majority of end-users on the market are familiar with digital procurement, most complex procurement methods for high-value contracts can be more easily digitalised, because their implementation will be building on both regulatory and technology experience gained in previous stages of the digitalisation process. 
 
-# **2.	Business decisions**
+## **2.	Business decisions**
 Public procurement systems should foster and solicit feedback to drive process improvements and innovation. Any public procurement stakeholder who might be affected by a procurement decision of the government should be able to provide feedback and participate at the right time. Feedback by buyers and sellers on each other improves their interactions. Feedback from citizens and users of public services helps improve delivery and builds public trust. It takes time and care to build trust, responding and adapting to changing needs and demands. Still, once civil society and business stakeholders are persuaded that public procurement system serves their welfare, incentives change and coalitions for reforms can be built that can overcome vested interests. The objective of an innovative digital government solution for public procurement should be creating online marketplaces that are delivering quality services for public and private sector alike.
 There are six key decisions identified which are defining a business model for digital procurement.
 **•	Single versus Multiple Platforms**
@@ -70,7 +70,7 @@ Regarding networking commercial platforms, a standardised business process and t
 **•	Development (and piloting)**  
 It is recommended to that a pilot implementation  is planned during development. This will ensure a smooth transition to full coverage of electronic procedures by implementing each newly set up procedure initially as a pilot. Ensuring each new implementation is adaptable to future developments requires the system to be built through modular solutions. This means each functionality can be individually developed and is scalable without affecting the rest of the system and still be interconnect with the OCDS Central Unit. 
 
-# **3.	Technology choices**  
+## **3.	Technology choices**  
 Existing paper-based procurement procedures should not be taken online, but the entire process should be redesigned as a user-friendly digital service, delivered in collaboration with private sector and benefiting from feedback loop with civil society and supplier organisations. A digital service, with open data and open source tools operated by the government to secure transparency, accountability and interoperability and collaborating with commercial operators of the electronic platforms to drive competition and innovation, should become a standard for digital government services.
 
 Standardized OCDS open data and open source tools help:
@@ -113,6 +113,6 @@ _Figure 3 – Digital public procurement cycle_
 The architecture of the open OCDS multi-platform digital procurement has been designed to fulfil public procurement policy requirements mandatory under the 2012 text of the WTO’s GPA and the 2014 EU Public Procurement Directives and deliver a modern digital procurement service covering entire ‘end-to-end’ public procurement life-cycle. 
 Functionality of an open networking digital procurement systems are designed for national-level public procurement systems of countries-parties to the 2012 WTO GPA and/or countries-parties to association agreements with the European Union. It supports all mandatory policy standards of these binding international treaties on public procurement but allows the governments to tailor public procurement policies and digital procurement tools to specifics of local jurisdiction, level of development of domestic market and locally available e-government services and government open data infrastructure.
 
-# Additional information
-## [Source code](https://github.com/OCDS-UNCITRAL-ONDP-Source-Code)
-## [Additional documentation](https://github.com/EBRDDigitalTransformation/OCDS-UNCITRAL-Open-Networking-Digital-Procurement/tree/main/Additional%20documentation)
+## Additional information
+### [Source code](https://github.com/OCDS-UNCITRAL-ONDP-Source-Code)
+### [Additional documentation](https://github.com/EBRDDigitalTransformation/OCDS-UNCITRAL-Open-Networking-Digital-Procurement/tree/main/Additional%20documentation)
