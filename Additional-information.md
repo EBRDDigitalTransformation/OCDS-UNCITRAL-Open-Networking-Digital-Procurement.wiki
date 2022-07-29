@@ -1,2 +1,0 @@
-- [Source code](https://github.com/OCDS-UNCITRAL-ONDP-Source-Code)
-- [Additional documentation](https://github.com/EBRDDigitalTransformation/OCDS-UNCITRAL-Open-Networking-Digital-Procurement/tree/main/Additional%20documentation)
