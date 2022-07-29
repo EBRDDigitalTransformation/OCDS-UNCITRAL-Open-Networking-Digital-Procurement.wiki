@@ -57,25 +57,31 @@ Public procurement systems should foster and solicit feedback to drive process i
 There are six key decisions identified which are defining a business model for digital procurement.
 
 **•	Single versus Multiple Platforms**
+
 Based on a review of experiences with single platforms, serving entire country and multi-platform eProcurement systems in various countries, a concept of open networking model has been developed. This is in principle a multi-platform system but it exchanges data among networking platforms in real time, using a central unit and standardised data exchange format. As a result, public procurement information can be accessed from every platform due to the existence of the OCDS Central Unit that synchronises the data across the network and contracting authorities can choose a platform to use without long-term contractual commitment to one service provider. Similarly, suppliers and contractors can submit their bids or participate in auctions from any platform regardless of the original platform where the tender was originally published.
 The open networking model provides a series of benefits which include:
  ![Image 2 OCDS UNCITRAL](https://github.com/EBRDDigitalTransformation/OCDS-UNCITRAL-Open-Networking-Digital-Procurement/blob/4a236d9ebe6ebee03cde7be84d24ac03d7fc1c51/Images/OCDSUncitralWiki2.png)
 
 **•	End-to-end digital process**
+
 The goal of eProcurement reforms in terms of coverage is full digital public procurement cycle, including pre-tendering (ePlanning) and post-tendering (eContract Management) phases. Complete electronic coverage is necessary, not only because it increases efficiency but also because it improves transparency, accountability, and traceability of public spending. Nevertheless, a complete digital public procurement cycle does not necessitate development of a single technical solution. The multi-platform networking model allows to design a digital process by which full process coverage is defined by government is terms of the eProcurement functionalities but functionalities are designated to be delivered by e-government services (where available) and/or delegated to the networking commercial platforms, if more affordable. 
 
-**•	Integration**  
+**•	Integration**
+
 The eProcurement should be integrated with eGovernment services, when available. Integration of eProcurement systems can help achieve several goals towards transparency and efficiency, such as: reduction of corruption and collusion risks in public procurement, improved data consistency and avoidance of duplication, as well as saving time for contracting authorities and economic operators by eliminating the need of providing and processing the evidence documents. 
 
-**•	Management**  
+**•	Management**
+
 The reform needs to allocate institutional responsibility for acquisition of eProcurement services or platforms and roles in deciding upon purchasing strategies for the public procurement framework. The overall approach towards management of the eProcurement systems should focus on cooperation through the division functions between different relevant stakeholders. 
 
-**•	Acquisition**  
+**•	Acquisition**
+
 The main recommendations related to acquisition of the open networking procurement system is to first develop or deploy the OCDS Central Units that should be government-owned or operated. This ensures that integration with e-government services and digital registers is smooth (G2G) and sensitive information is controlled by the government, reducing security risks. To reduce acquisition costs for eProcurement available OCDS-based open source solutions can be used, developed under technical cooperation projects sponsored by international donors (World Bank, ADB, EBRD). The prototypes of the OCDS digital procurement and data analysis tools are available under open source licences and are deliberately designed for use with minimal IT support and low-intensity maintenance. When required, further development of the tools is intentionally low-cost, low-skills affair. Typically, it can be done by configuration, without additional programing, to keep costs of digital government solution low for government users.
 
 Regarding networking commercial platforms, a standardised business process and technical and functional requirements should be available to connect their platforms to the OCDS Central Unit of the procurement system.  It is also it is important that there is a clear and reliable accreditation process for private e-commerce operators before they are able to provide different digital procurement services to contracting authorities and suppliers. The accreditation process should include compliance, integration and technical tests that will ensure a ‘single window’, ‘zero paper’ and ‘once only’ digital procurement service. 
 
-**•	Development (and piloting)**  
+**•	Development (and piloting)**
+
 It is recommended to that a pilot implementation  is planned during development. This will ensure a smooth transition to full coverage of electronic procedures by implementing each newly set up procedure initially as a pilot. Ensuring each new implementation is adaptable to future developments requires the system to be built through modular solutions. This means each functionality can be individually developed and is scalable without affecting the rest of the system and still be interconnect with the OCDS Central Unit. 
 
 ## **3.	Technology choices**  
