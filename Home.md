@@ -1,5 +1,3 @@
-# [Open Contracting Digital Procurement System](https://github.com/EBRDDigitalTransformation/OCDS-UNCITRAL-Open-Networking-Digital-Procurement/wiki)
-
 ## _Executive summary_
 The concept paper summarises a vision for digital transformation of public procurement developed by the EBRD UNCITRAL Public Procurement Initiative, a joint technical cooperation programme of the European Bank for Reconstruction and Development (the EBRD) and United Nations Commission on International Trade Law (UNCITRAL).  The paper details main characteristics of the innovative approach to digitalisation of public procurement function in the government, in line with Open Government principles and building on Open Contracting Data Standard. 
 Key considerations for implementation of the new digital procurement model are explained from regulatory, business and technology perspectives and aim to facilitate a governance model for public procurement function that is delivering:
