@@ -127,6 +127,7 @@ The open OCDS multi-platform networking digital procurement is designed to cover
 The architecture of the open OCDS multi-platform digital procurement has been designed to fulfil public procurement policy requirements mandatory under the 2012 text of the WTO’s GPA and the 2014 EU Public Procurement Directives and deliver a modern digital procurement service covering entire ‘end-to-end’ public procurement life-cycle. 
 Functionality of an open networking digital procurement systems are designed for national-level public procurement systems of countries-parties to the 2012 WTO GPA and/or countries-parties to association agreements with the European Union. It supports all mandatory policy standards of these binding international treaties on public procurement but allows the governments to tailor public procurement policies and digital procurement tools to specifics of local jurisdiction, level of development of domestic market and locally available e-government services and government open data infrastructure.
 
-## Additional information
+## **4.	Additional information** 
+
 ### [Source code](https://github.com/OCDS-UNCITRAL-ONDP-Source-Code)
 ### [Additional documentation](https://github.com/EBRDDigitalTransformation/OCDS-UNCITRAL-Open-Networking-Digital-Procurement/tree/main/Additional%20documentation)
